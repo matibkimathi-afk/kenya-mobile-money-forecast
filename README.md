@@ -4,7 +4,7 @@
 
 This is a time series analysis and forecast built on 19 years of official Central Bank of Kenya data (March 2007 – September 2026), with a dataset ready for a Tableau dashboard.
 
-**Tableau dashboard:** link coming soon <!-- replace with your Tableau Public link -->
+**[▶ Interactive Tableau dashboard](https://public.tableau.com/app/profile/benson.kimathi/viz/KenyaMobileMoney-TrendsandForecast/KenyaMobileMoneyMoreAgentsLessCashCBKdataMar2007-Sep2026forecasttoSep2027)**
 
 ![12-month forecast](reports/figures/06_forecast_value.png)
 

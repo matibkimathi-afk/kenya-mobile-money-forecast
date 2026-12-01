@@ -108,7 +108,7 @@ Make the text large (28 pt) and add a small label above each.
 
 1. *File → Save to Tableau Public*, named **"Kenya Mobile Money – Trends and Forecast"**.
 2. On your Tableau Public profile, open the viz → *Edit details* → add a description and the GitHub repo link.
-3. Copy the share link and paste it into this repo's README, replacing the line `Tableau dashboard: link coming soon`.
+3. Copy the share link and paste it into this repo's README.
 
 ## Style tips
 
