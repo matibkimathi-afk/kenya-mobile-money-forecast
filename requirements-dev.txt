@@ -1,0 +1,4 @@
+-r requirements.txt
+jupyter
+requests      # scripts/fetch_cbk.py
+lxml          # HTML table parsing in scripts/fetch_cbk.py

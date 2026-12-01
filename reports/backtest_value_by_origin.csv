@@ -1,0 +1,21 @@
+model,origin,mape
+Naive (last month's daily rate),Sep 2022,6.3856072033961055
+Naive (last month's daily rate),Sep 2023,7.2067428865795105
+Naive (last month's daily rate),Sep 2024,2.9165326412650847
+Naive (last month's daily rate),Sep 2025,2.8884329677214033
+Seasonal naive (same month last year),Sep 2022,4.279111260764098
+Seasonal naive (same month last year),Sep 2023,10.507276849084079
+Seasonal naive (same month last year),Sep 2024,4.905006586512051
+Seasonal naive (same month last year),Sep 2025,4.448686107461315
+Holt-Winters (ETS),Sep 2022,11.7214535963772
+Holt-Winters (ETS),Sep 2023,6.735899298185112
+Holt-Winters (ETS),Sep 2024,3.740323309633907
+Holt-Winters (ETS),Sep 2025,3.1641151157389005
+"SARIMA (1,1,1)(0,1,1)12",Sep 2022,13.884574041541988
+"SARIMA (1,1,1)(0,1,1)12",Sep 2023,7.023906807281222
+"SARIMA (1,1,1)(0,1,1)12",Sep 2024,5.772740909483465
+"SARIMA (1,1,1)(0,1,1)12",Sep 2025,5.690995600893264
+"ARIMA (2,1,0) + December & COVID effects",Sep 2022,5.884303197834154
+"ARIMA (2,1,0) + December & COVID effects",Sep 2023,7.153844615599985
+"ARIMA (2,1,0) + December & COVID effects",Sep 2024,2.4209787267577543
+"ARIMA (2,1,0) + December & COVID effects",Sep 2025,2.8924768242077032

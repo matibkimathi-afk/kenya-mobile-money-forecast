@@ -1,0 +1,141 @@
+{
+  "latest_month": "September 2026",
+  "latest": {
+    "active_agents": 568518.0,
+    "registered_accounts_mn": 97.04,
+    "agent_cico_volume_mn": 216.61,
+    "agent_cico_value_ksh_bn": 733.45,
+    "txn_per_agent": 381.0081650888802,
+    "value_per_txn_ksh": 3386.039425695951
+  },
+  "yoy_pct": {
+    "active_agents": 24.5,
+    "registered_accounts_mn": 11.5,
+    "agent_cico_volume_mn": 2.9,
+    "agent_cico_value_ksh_bn": 7.1
+  },
+  "annual_value_ksh_bn": {
+    "2008": 166.6,
+    "2009": 473.4,
+    "2010": 732.2,
+    "2011": 1169.2,
+    "2012": 1544.8,
+    "2013": 1901.6,
+    "2014": 2371.8,
+    "2015": 2816.1,
+    "2016": 3355.1,
+    "2017": 3638.5,
+    "2018": 3984.4,
+    "2019": 4345.8,
+    "2020": 5213.5,
+    "2021": 6868.8,
+    "2022": 7908.8,
+    "2023": 7953.9,
+    "2024": 8697.7,
+    "2025": 8236.5
+  },
+  "agents_growth_since_dec2023_pct": 76.3,
+  "txn_per_agent_2023_avg": 615.0,
+  "txn_per_agent_last12_avg": 407.0,
+  "seasonal_index_total": {
+    "1": 0.9,
+    "2": -4.0,
+    "3": 2.5,
+    "4": -3.8,
+    "5": 0.6,
+    "6": -3.1,
+    "7": 1.9,
+    "8": 1.4,
+    "9": -0.5,
+    "10": 1.7,
+    "11": -0.8,
+    "12": 7.6
+  },
+  "seasonal_index_per_day": {
+    "1": -1.0,
+    "2": 3.3,
+    "3": 0.7,
+    "4": -2.4,
+    "5": -1.2,
+    "6": -1.6,
+    "7": 0.0,
+    "8": -0.4,
+    "9": 0.9,
+    "10": -0.2,
+    "11": 0.7,
+    "12": 5.6
+  },
+  "backtest_value": [
+    {
+      "model": "ARIMA (2,1,0) + December & COVID effects",
+      "Average error (MAPE %)": 4.59,
+      "Worst origin (MAPE %)": 7.15
+    },
+    {
+      "model": "Naive (last month's daily rate)",
+      "Average error (MAPE %)": 4.85,
+      "Worst origin (MAPE %)": 7.21
+    },
+    {
+      "model": "Seasonal naive (same month last year)",
+      "Average error (MAPE %)": 6.04,
+      "Worst origin (MAPE %)": 10.51
+    },
+    {
+      "model": "Holt-Winters (ETS)",
+      "Average error (MAPE %)": 6.34,
+      "Worst origin (MAPE %)": 11.72
+    },
+    {
+      "model": "SARIMA (1,1,1)(0,1,1)12",
+      "Average error (MAPE %)": 8.09,
+      "Worst origin (MAPE %)": 13.88
+    }
+  ],
+  "backtest_volume": [
+    {
+      "model": "Holt-Winters (ETS)",
+      "Average error (MAPE %)": 2.82,
+      "Worst origin (MAPE %)": 4.05
+    },
+    {
+      "model": "ARIMA (2,1,0) + December & COVID effects",
+      "Average error (MAPE %)": 3.11,
+      "Worst origin (MAPE %)": 5.13
+    },
+    {
+      "model": "Naive (last month's daily rate)",
+      "Average error (MAPE %)": 3.24,
+      "Worst origin (MAPE %)": 6.22
+    },
+    {
+      "model": "SARIMA (1,1,1)(0,1,1)12",
+      "Average error (MAPE %)": 3.53,
+      "Worst origin (MAPE %)": 6.22
+    },
+    {
+      "model": "Seasonal naive (same month last year)",
+      "Average error (MAPE %)": 3.87,
+      "Worst origin (MAPE %)": 5.9
+    }
+  ],
+  "forecast": {
+    "period": "Oct 2026 - Sep 2027",
+    "value_total_ksh_bn": 8982.4,
+    "value_prev12_ksh_bn": 8361.2,
+    "value_change_pct": 7.4,
+    "volume_total_mn": 2643.5,
+    "volume_prev12_mn": 2583.0,
+    "volume_change_pct": 2.3,
+    "value_last_month_80": [
+      614.5,
+      879.0
+    ],
+    "value_last_month_95": [
+      558.9,
+      966.3
+    ],
+    "value_last_month_point": 734.9,
+    "value_dec_point": 800.0
+  }
+}
